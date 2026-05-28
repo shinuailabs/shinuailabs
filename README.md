@@ -1,7 +1,4 @@
 <img width="2172" height="724" alt="shinuailabs-banner png" src="https://github.com/user-attachments/assets/46a6766c-1e8b-4e3a-af67-c15ce4fd152d" />
-<p align="center">
-  <img src="shinuailabs-banner.png" alt="ShinuAI Labs Banner" width="100%" />
-</p>
 
 # 🚀 ShinuAI Labs
 
