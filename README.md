@@ -75,6 +75,9 @@ AI-assisted research and knowledge mastery workflow platform.
 
 Exploring AI-driven quality engineering, intelligent testing workflows, and autonomous execution systems.
 
+# 🌐 web
+🔗Website:
+https://shinuailabs.com 
 ---
 
 # 🌐 Public Portfolio
